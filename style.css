@@ -6,7 +6,7 @@ body{
  }
 
 #left-colomn{
-   width: 60%;
+   width: 60px;
    float: left;
    background-color:aqua;     
 }
