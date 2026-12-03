@@ -1,20 +1,27 @@
 body{ 
     margin: 0;
     padding: 0;  
-    width: 100%;                                           
+    width: 100%;
     background-color: white;	    
- }
+}
 
 #left-colomn{
-   width: 60px;
-   float: left;
-   background-color:aqua;     
+    width: 30%;
+    height: 100vh;
+    float: left;
+    background-color: aqua;     
+}
+
+#right-colomn{
+    width: 70%;
+    height: 100vh;
+    float: right;
 }
 
 #right-colomn img{
-     width: 230px;
-     margin-left: 140px;
-     margin-top: 100px;
+    width: 230px;
+    margin-left: 140px;
+    margin-top: 100px;
 }
 
 img#logo{
