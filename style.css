@@ -1,9 +1,7 @@
-
 body {
     margin: 0;
     padding: 0;
     width: 100%;
-    min-height: 100%;
     background-color: white;
 }
 
@@ -13,9 +11,7 @@ body {
     min-hright: 100vh;
     float: left;
     background-color: aqua;
-    overflow-y: auto;
-    box-sizing: border-box;
-}
+    }
 
 #left-column img {
     width: 80px;
